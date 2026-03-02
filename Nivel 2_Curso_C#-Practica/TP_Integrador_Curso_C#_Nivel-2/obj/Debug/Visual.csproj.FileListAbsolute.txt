@@ -1,0 +1,49 @@
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\TP_Integrador_Curso_C#_Nivel-2.exe.config
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\TP_Integrador_Curso_C#_Nivel-2.exe
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\TP_Integrador_Curso_C#_Nivel-2.pdb
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\Conexiones.dll
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\Dominio.dll
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\Conexiones.pdb
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\Dominio.pdb
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\Visual.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C__Nivel_2.Pantalla_1.resources
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C__Nivel_2.Properties.Resources.resources
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\Visual.csproj.GenerateResource.cache
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\Visual.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\Visual.csproj.Up2Date
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C#_Nivel-2.exe
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C#_Nivel-2.pdb
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C__Nivel_2.Pantalla_Alta.resources
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\TP_Integrador_Curso_C#_Nivel-2.exe.config
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\TP_Integrador_Curso_C#_Nivel-2.exe
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\TP_Integrador_Curso_C#_Nivel-2.pdb
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\Conexiones.dll
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\Dominio.dll
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\Conexiones.pdb
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\Dominio.pdb
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\Visual.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C__Nivel_2.Pantalla_Alta.resources
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C__Nivel_2.Pantalla_1.resources
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C__Nivel_2.Properties.Resources.resources
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\Visual.csproj.GenerateResource.cache
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\Visual.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\Visual.csproj.Up2Date
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C#_Nivel-2.exe
+C:\Users\Usuario\Desktop\TP_Integrador_Curso_C#_Nivel-2\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C#_Nivel-2.pdb
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\TP_Integrador_Curso_C#_Nivel-2.exe.config
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\TP_Integrador_Curso_C#_Nivel-2.exe
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\TP_Integrador_Curso_C#_Nivel-2.pdb
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\Conexiones.dll
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\Dominio.dll
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\Conexiones.pdb
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\bin\Debug\Dominio.pdb
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\Visual.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C#_Nivel-2.exe.config
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C__Nivel_2.Pantalla_Alta.resources
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C__Nivel_2.Pantalla_1.resources
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C__Nivel_2.Properties.Resources.resources
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\Visual.csproj.GenerateResource.cache
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\Visual.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\Visual.csproj.Up2Date
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C#_Nivel-2.exe
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\TP_Integrador_Curso_C#_Nivel-2\obj\Debug\TP_Integrador_Curso_C#_Nivel-2.pdb

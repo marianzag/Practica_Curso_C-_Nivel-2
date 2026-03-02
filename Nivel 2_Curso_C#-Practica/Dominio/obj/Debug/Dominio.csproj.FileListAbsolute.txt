@@ -1,0 +1,12 @@
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\Dominio\bin\Debug\Dominio.dll
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\Dominio\bin\Debug\Dominio.pdb
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\Dominio\obj\Debug\Dominio.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\Dominio\obj\Debug\Dominio.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\Dominio\obj\Debug\Dominio.dll
+C:\Users\Usuario\Desktop\CURSO C#\TP_Integrador_Zagman_Mariano\TP_Integrador_Curso_C#_Nivel-2\Dominio\obj\Debug\Dominio.pdb
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\Dominio\bin\Debug\Dominio.dll
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\Dominio\bin\Debug\Dominio.pdb
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\Dominio\obj\Debug\Dominio.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\Dominio\obj\Debug\Dominio.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\Dominio\obj\Debug\Dominio.dll
+C:\Users\Usuario\Desktop\Nivel 2_Curso_C#-Practica\Dominio\obj\Debug\Dominio.pdb
