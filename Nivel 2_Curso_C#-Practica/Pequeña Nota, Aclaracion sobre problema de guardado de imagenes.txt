@@ -1,0 +1,8 @@
+No elimine la carpeta bin, y en su lugar la utilice para guardar la carpeta de imagenes
+de esta manera puedo usar una ruta relativa en lugar de una absoluta, sin que esta deje
+de funcionar en otra pc, en caso de querer eliminarla, debera cambiarse la ruta de acceso en App.Config
+
+
+Como una de las consignas era no modificar la base de datos, y no existina ninguna columna
+que pudiera utilizar como metodo para realizar una eliminacion logica, el programa solo
+permite la eliminacion fisica.
