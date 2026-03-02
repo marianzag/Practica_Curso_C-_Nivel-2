@@ -1,8 +1,8 @@
 Se requieren conocimientos de SQL, y tener el servicio de SQL Express (gratuito) para poder crear la siguente base de datos. 
-IMPORTANTE: La base de datos debe llamarse "CATALOGO_DB"
+IMPORTANTE: La base de datos debe llamarse "CATALOGO_DB", en el siguente script ya hay algunos registros para precargar y probar
 
 
-SCRIPT
+SCRIPT (ver en modo CODE)
 ---------------------------------------
 [CATALOGO_DB.txt](https://github.com/user-attachments/files/25671455/CATALOGO_DB.txt)
 use master
