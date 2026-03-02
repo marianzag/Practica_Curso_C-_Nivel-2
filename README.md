@@ -2,7 +2,7 @@ Se requieren conocimientos de SQL, y tener el servicio de SQL Express (gratuito)
 IMPORTANTE: La base de datos debe llamarse "CATALOGO_DB"
 
 
-SCRIPT para DataBase Dentro del archivo
+SCRIPT
 ---------------------------------------
 [CATALOGO_DB.txt](https://github.com/user-attachments/files/25671455/CATALOGO_DB.txt)
 use master
